@@ -1,14 +1,17 @@
-"""SafeDeen 24/7 GitHub Actions daily social poster (IG Reels, FB Page, YouTube Shorts)."""
+"""SafeDeen 24/7 GitHub Actions daily social poster using a single COMPOSIO_API_KEY."""
 import datetime
 import json
 import os
-import time
-import requests
-from google.oauth2.credentials import Credentials
-from googleapiclient.discovery import build
-from googleapiclient.http import MediaFileUpload
+from composio import Composio
 
 QUEUE_FILE = "queue.json"
+IG_ACCOUNT = "instagram_geront-ray"
+IG_USER_ID = "26891715713836630"
+FB_ACCOUNT = "facebook_veneer-carum"
+FB_PAGE_ID = "1243162428874762"
+YT_ACCOUNT = "youtube_solar-horror"
+PIN_ACCOUNT = "pinterest_pulp-dirian"
+PIN_BOARD_ID = "1136173880934334226"
 
 
 def load_queue():
@@ -19,81 +22,6 @@ def load_queue():
 def save_queue(data):
     with open(QUEUE_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
-
-
-def post_instagram(video_url, cover_url, caption):
-    ig_id = os.environ["IG_USER_ID"]
-    token = os.environ["IG_ACCESS_TOKEN"]
-    r = requests.post(
-        f"https://graph.instagram.com/v21.0/{ig_id}/media",
-        data={
-            "media_type": "REELS",
-            "video_url": video_url,
-            "cover_url": cover_url,
-            "caption": caption,
-            "share_to_feed": "true",
-            "access_token": token,
-        },
-        timeout=60,
-    )
-    r.raise_for_status()
-    cid = r.json()["id"]
-    for _ in range(24):
-        st = requests.get(
-            f"https://graph.instagram.com/v21.0/{cid}",
-            params={"fields": "status_code", "access_token": token},
-            timeout=30,
-        ).json()
-        if st.get("status_code") == "FINISHED":
-            break
-        time.sleep(5)
-    pub = requests.post(
-        f"https://graph.instagram.com/v21.0/{ig_id}/media_publish",
-        data={"creation_id": cid, "access_token": token},
-        timeout=60,
-    )
-    pub.raise_for_status()
-    return pub.json()["id"]
-
-
-def post_facebook(video_url, title, description):
-    page_id = os.environ["FB_PAGE_ID"]
-    token = os.environ["FB_PAGE_TOKEN"]
-    r = requests.post(
-        f"https://graph.facebook.com/v21.0/{page_id}/videos",
-        data={"file_url": video_url, "title": title, "description": description, "access_token": token},
-        timeout=90,
-    )
-    r.raise_for_status()
-    return r.json()["id"]
-
-
-def post_youtube(video_path, title, description):
-    creds = Credentials(
-        token=None,
-        refresh_token=os.environ["YT_REFRESH_TOKEN"],
-        token_uri="https://oauth2.googleapis.com/token",
-        client_id=os.environ["YT_CLIENT_ID"],
-        client_secret=os.environ["YT_CLIENT_SECRET"],
-        scopes=["https://www.googleapis.com/auth/youtube.upload"],
-    )
-    yt = build("youtube", "v3", credentials=creds)
-    yt_title = (title[:88] + " #Shorts") if "#Shorts" not in title else title[:100]
-    body = {
-        "snippet": {
-            "title": yt_title,
-            "description": description,
-            "tags": ["SafeDeen", "MuslimParenting", "Quran", "Shorts"],
-            "categoryId": "27",
-        },
-        "status": {"privacyStatus": "public"},
-    }
-    media = MediaFileUpload(video_path, mimetype="video/mp4", resumable=True)
-    req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
-    resp = None
-    while resp is None:
-        _, resp = req.next_chunk()
-    return resp["id"]
 
 
 def main():
@@ -113,19 +41,92 @@ def main():
     video_url = f"{raw_base}/{item['video_relpath']}"
     cover_url = f"{raw_base}/{item['poster_relpath']}"
 
+    client = Composio(api_key=os.environ["COMPOSIO_API_KEY"])
     results = {}
-    if os.environ.get("IG_ACCESS_TOKEN"):
-        results["instagram_id"] = post_instagram(video_url, cover_url, item["caption"])
-    if os.environ.get("FB_PAGE_TOKEN"):
-        results["facebook_id"] = post_facebook(video_url, item["title"], item["caption"])
-    if os.environ.get("YT_REFRESH_TOKEN"):
-        results["youtube_id"] = post_youtube(item["video_relpath"], item["title"], item["caption"])
+
+    # 1. Facebook Page
+    fb = client.tools.execute(
+        "FACEBOOK_CREATE_VIDEO_POST",
+        arguments={
+            "page_id": FB_PAGE_ID,
+            "file_url": video_url,
+            "title": item["title"],
+            "description": item["caption"],
+            "published": True,
+        },
+        connected_account_id=FB_ACCOUNT,
+        dangerously_skip_version_check=True,
+    )
+    results["facebook"] = fb
+
+    # 2. Instagram Reels
+    ig_c = client.tools.execute(
+        "INSTAGRAM_POST_IG_USER_MEDIA",
+        arguments={
+            "ig_user_id": IG_USER_ID,
+            "media_type": "REELS",
+            "video_url": video_url,
+            "cover_url": cover_url,
+            "caption": item["caption"],
+            "share_to_feed": True,
+        },
+        connected_account_id=IG_ACCOUNT,
+        dangerously_skip_version_check=True,
+    )
+    cid = (ig_c.get("data") or {}).get("id")
+    if cid:
+        ig_p = client.tools.execute(
+            "INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH",
+            arguments={
+                "ig_user_id": IG_USER_ID,
+                "creation_id": cid,
+                "max_wait_seconds": 120,
+                "poll_interval_seconds": 5,
+            },
+            connected_account_id=IG_ACCOUNT,
+            dangerously_skip_version_check=True,
+        )
+        results["instagram"] = ig_p
+    else:
+        results["instagram_error"] = ig_c
+
+    # 3. YouTube Shorts
+    yt_title = (item["title"][:88] + " #Shorts") if "#Shorts" not in item["title"] else item["title"][:100]
+    yt = client.tools.execute(
+        "YOUTUBE_UPLOAD_VIDEO",
+        arguments={
+            "title": yt_title,
+            "description": item["caption"],
+            "tags": ["SafeDeen", "MuslimParenting", "Quran", "Shorts"],
+            "categoryId": "27",
+            "privacyStatus": "public",
+            "videoFilePath": item["video_relpath"],
+        },
+        connected_account_id=YT_ACCOUNT,
+        dangerously_skip_version_check=True,
+    )
+    results["youtube"] = yt
+
+    # 4. Pinterest Pin
+    pin = client.tools.execute(
+        "PINTEREST_CREATE_PIN",
+        arguments={
+            "board_id": PIN_BOARD_ID,
+            "title": item["title"][:100],
+            "description": item["caption"][:740],
+            "link": "https://safedeen.com",
+            "media_source": {"source_type": "image_url", "url": cover_url},
+        },
+        connected_account_id=PIN_ACCOUNT,
+        dangerously_skip_version_check=True,
+    )
+    results["pinterest"] = pin
 
     item["status"] = "published"
     item["published_date"] = today
     item["results"] = results
     save_queue(queue)
-    print("Published:", item["slug"], results)
+    print("Published:", item["slug"])
 
 
 if __name__ == "__main__":
