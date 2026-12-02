@@ -1,8 +1,12 @@
-"""SafeDeen 24/7 GitHub Actions social poster (IG Reels, FB Page, YouTube Shorts, Pinterest)."""
+"""SafeDeen 24/7 GitHub Actions daily social poster (IG Reels, FB Page, YouTube Shorts)."""
+import datetime
 import json
 import os
 import time
 import requests
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
 
 QUEUE_FILE = "queue.json"
 
@@ -64,9 +68,40 @@ def post_facebook(video_url, title, description):
     return r.json()["id"]
 
 
+def post_youtube(video_path, title, description):
+    creds = Credentials(
+        token=None,
+        refresh_token=os.environ["YT_REFRESH_TOKEN"],
+        token_uri="https://oauth2.googleapis.com/token",
+        client_id=os.environ["YT_CLIENT_ID"],
+        client_secret=os.environ["YT_CLIENT_SECRET"],
+        scopes=["https://www.googleapis.com/auth/youtube.upload"],
+    )
+    yt = build("youtube", "v3", credentials=creds)
+    yt_title = (title[:88] + " #Shorts") if "#Shorts" not in title else title[:100]
+    body = {
+        "snippet": {
+            "title": yt_title,
+            "description": description,
+            "tags": ["SafeDeen", "MuslimParenting", "Quran", "Shorts"],
+            "categoryId": "27",
+        },
+        "status": {"privacyStatus": "public"},
+    }
+    media = MediaFileUpload(video_path, mimetype="video/mp4", resumable=True)
+    req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
+    resp = None
+    while resp is None:
+        _, resp = req.next_chunk()
+    return resp["id"]
+
+
 def main():
     queue = load_queue()
-    pending = [x for x in queue if x.get("status") == "pending"]
+    today = (datetime.datetime.utcnow() + datetime.timedelta(hours=8)).strftime("%Y-%m-%d")
+    pending = [x for x in queue if x.get("status") == "pending" and x.get("target_date", today) <= today]
+    if not pending:
+        pending = [x for x in queue if x.get("status") == "pending"]
     if not pending:
         print("No pending items in queue.json")
         return
@@ -83,8 +118,11 @@ def main():
         results["instagram_id"] = post_instagram(video_url, cover_url, item["caption"])
     if os.environ.get("FB_PAGE_TOKEN"):
         results["facebook_id"] = post_facebook(video_url, item["title"], item["caption"])
+    if os.environ.get("YT_REFRESH_TOKEN"):
+        results["youtube_id"] = post_youtube(item["video_relpath"], item["title"], item["caption"])
 
     item["status"] = "published"
+    item["published_date"] = today
     item["results"] = results
     save_queue(queue)
     print("Published:", item["slug"], results)
