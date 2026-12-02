@@ -20,19 +20,13 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install requests google-api-python-client google-auth google-auth-oauthlib
+        run: pip install composio requests
 
-      - name: Publish next queued post to IG, FB & YouTube Shorts
+      - name: Publish next queued post via Composio
         env:
           REPO_OWNER: ${{ github.repository_owner }}
           REPO_NAME: ${{ github.event.repository.name }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
         run: python scripts/post_daily.py
 
       - name: Commit updated queue.json
