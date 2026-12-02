@@ -1,9 +1,9 @@
-name: SafeDeen 3x Daily Social Poster
+name: SafeDeen Daily Social Poster (1/Day)
 
 on:
   schedule:
-    # 09:00 AM, 02:00 PM, 08:00 PM Malaysia/Singapore Time (+08:00)
-    - cron: '0 1,6,12 * * *'
+    # 09:00 AM Malaysia/Singapore Time (+08:00) = 01:00 UTC daily
+    - cron: '0 1 * * *'
   workflow_dispatch:
 
 permissions:
@@ -20,9 +20,9 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install requests google-api-python-client google-auth-oauthlib
+        run: pip install requests google-api-python-client google-auth google-auth-oauthlib
 
-      - name: Publish next queued post to IG, FB, YouTube & Pinterest
+      - name: Publish next queued post to IG, FB & YouTube Shorts
         env:
           REPO_OWNER: ${{ github.repository_owner }}
           REPO_NAME: ${{ github.event.repository.name }}
@@ -33,8 +33,6 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          PINTEREST_TOKEN: ${{ secrets.PINTEREST_TOKEN }}
-          PINTEREST_BOARD_ID: ${{ secrets.PINTEREST_BOARD_ID }}
         run: python scripts/post_daily.py
 
       - name: Commit updated queue.json
@@ -42,5 +40,5 @@ jobs:
           git config user.name "SafeDeen Bot"
           git config user.email "bot@safedeen.com"
           git add queue.json
-          git diff --staged --quiet || git commit -m "Mark post published [skip ci]"
+          git diff --staged --quiet || git commit -m "Mark daily post published [skip ci]"
           git push
