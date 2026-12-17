@@ -15,6 +15,8 @@ PIN_BOARD_ID = "1136173880934334226"
 
 
 def load_queue():
+    if not os.path.exists(QUEUE_FILE):
+        return []
     with open(QUEUE_FILE, "r", encoding="utf-8") as f:
         return json.load(f)
 
@@ -26,6 +28,10 @@ def save_queue(data):
 
 def main():
     queue = load_queue()
+    if not queue:
+        print("No queue.json or empty queue; nothing to publish.")
+        return
+
     today = (datetime.datetime.utcnow() + datetime.timedelta(hours=8)).strftime("%Y-%m-%d")
     pending = [x for x in queue if x.get("status") == "pending" and x.get("target_date", today) <= today]
     if not pending:
