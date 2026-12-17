@@ -31,8 +31,10 @@ jobs:
 
       - name: Commit updated queue.json
         run: |
-          git config user.name "SafeDeen Bot"
-          git config user.email "bot@safedeen.com"
-          git add queue.json
-          git diff --staged --quiet || git commit -m "Mark daily post published [skip ci]"
-          git push
+          if [ -f queue.json ]; then
+            git config user.name "SafeDeen Bot"
+            git config user.email "bot@safedeen.com"
+            git add queue.json
+            git diff --staged --quiet || git commit -m "Mark daily post published [skip ci]"
+            git push
+          fi
