@@ -13,7 +13,7 @@ IG_ACCOUNT = "instagram_geront-ray"
 IG_USER_ID = "26891715713836630"
 FB_ACCOUNT = "facebook_veneer-carum"
 FB_PAGE_ID = "1243162428874762"
-YT_ACCOUNT = "youtube_appius-keta"
+YT_ACCOUNT = "youtube_solar-horror"
 PIN_ACCOUNT = "pinterest_pulp-dirian"
 PIN_BOARD_ID = "1136173880934334226"
 
@@ -90,7 +90,13 @@ def exec_tool(api_key: str, tool_slug: str, account: str, arguments: dict, thoug
         },
         timeout=150,
     )
-    return res["data"]["results"][0]["response"]
+    results = (res.get("data") or {}).get("results") or []
+    if not results:
+        raise RuntimeError(f"Empty results from Composio: {json.dumps(res)[:500]}")
+    first = results[0]
+    if "response" in first:
+        return first["response"]
+    raise RuntimeError(f"Tool error ({tool_slug}): {json.dumps(first)[:500]}")
 
 
 def delete_github_media_file(media_repo: str, relpath: str, token: str) -> bool:
@@ -257,7 +263,13 @@ print(json.dumps({{"res": yt_res, "err": yt_err}}))
             },
             timeout=180,
         )
-        results["youtube"] = wb_out.get("data", {})
+        stdout = (wb_out.get("data") or {}).get("stdout", "")
+        last_line = stdout.strip().splitlines()[-1] if stdout.strip() else "{}"
+        parsed_yt = json.loads(last_line) if last_line.startswith("{") else {"raw": stdout}
+        if parsed_yt.get("err") or not parsed_yt.get("res"):
+            results["youtube_error"] = parsed_yt
+        else:
+            results["youtube"] = parsed_yt["res"]
     except Exception as exc:
         results["youtube_error"] = str(exc)
 
