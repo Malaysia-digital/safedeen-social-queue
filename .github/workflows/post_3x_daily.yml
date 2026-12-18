@@ -5,6 +5,15 @@ on:
     # 09:00 AM Malaysia/Singapore Time (+08:00) = 01:00 UTC daily
     - cron: '0 1 * * *'
   workflow_dispatch:
+    inputs:
+      force_one:
+        description: 'Force-publish the next pending item now (for testing)'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
 
 permissions:
   contents: write
@@ -27,6 +36,7 @@ jobs:
           MEDIA_REPO: Malaysia-digital/safedeen-media
           MEDIA_GH_TOKEN: ${{ secrets.MEDIA_GH_TOKEN }}
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+          FORCE_ONE: ${{ github.event.inputs.force_one || 'false' }}
         run: python scripts/post_daily.py
 
       - name: Commit updated queue.json
