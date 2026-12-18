@@ -229,7 +229,7 @@ def publish_item(api_key: str, item: dict, raw_base: str, today: str) -> bool:
     except Exception as exc:
         results["instagram_error"] = str(exc)
 
-    # 3. YouTube Shorts (download inside Composio workbench and upload)
+    # 3. YouTube Shorts (download inside Composio workbench, upload to S3, then upload to YT)
     try:
         yt_title = (item["title"][:88] + " #Shorts") if "#Shorts" not in item["title"] else item["title"][:100]
         wb_code = f"""
@@ -239,26 +239,32 @@ r.raise_for_status()
 local_path = "/tmp/{item['slug']}.mp4"
 with open(local_path, "wb") as f:
     f.write(r.content)
-yt_res, yt_err = run_composio_tool(
-    "YOUTUBE_UPLOAD_VIDEO",
-    {{
-        "title": {json.dumps(yt_title)},
-        "description": {json.dumps(item["caption"])},
-        "tags": ["SafeDeen", "MuslimParenting", "Quran", "Shorts"],
-        "categoryId": "27",
-        "privacyStatus": "public",
-        "videoFilePath": local_path,
-    }},
-    account={json.dumps(YT_ACCOUNT)},
-)
-print(json.dumps({{"res": yt_res, "err": yt_err}}))
+up_res, up_err = upload_local_file(local_path)
+if up_err or not up_res:
+    print(json.dumps({{"res": {{}}, "err": f"upload_local_file failed: {{up_err}} {{up_res}}"}}))
+else:
+    s3key = up_res.get("s3key") or (up_res.get("data") or {{}}).get("s3key") or up_res.get("key")
+    file_obj = {{"name": "{item['slug']}.mp4", "mimetype": "video/mp4", "s3key": s3key}} if s3key else up_res
+    yt_res, yt_err = run_composio_tool(
+        "YOUTUBE_UPLOAD_VIDEO",
+        {{
+            "title": {json.dumps(yt_title)},
+            "description": {json.dumps(item["caption"])},
+            "tags": ["SafeDeen", "MuslimParenting", "Quran", "Shorts"],
+            "categoryId": "27",
+            "privacyStatus": "public",
+            "videoFilePath": file_obj,
+        }},
+        account={json.dumps(YT_ACCOUNT)},
+    )
+    print(json.dumps({{"res": yt_res, "err": yt_err}}))
 """
         wb_out = call_composio_mcp(
             api_key,
             "COMPOSIO_REMOTE_WORKBENCH",
             {
                 "session_id": "safedeen_daily",
-                "thought": "Download Reel MP4 and upload to YouTube Shorts.",
+                "thought": "Download Reel MP4, upload to Composio S3, and upload to YouTube Shorts.",
                 "code_to_execute": wb_code,
             },
             timeout=180,
