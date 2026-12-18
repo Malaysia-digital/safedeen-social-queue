@@ -14,7 +14,7 @@ IG_USER_ID = "26891715713836630"
 FB_ACCOUNT = "facebook_shiite-amhar"
 FB_PAGE_ID = "1243162428874762"
 YT_ACCOUNT = "youtube_chair-cheap"
-PIN_ACCOUNT = "pinterest_pulp-dirian"
+PIN_ACCOUNT = "pinterest_enrich-savoy"
 PIN_BOARD_ID = "1136173880934334226"
 
 MAX_PER_RUN = 3
