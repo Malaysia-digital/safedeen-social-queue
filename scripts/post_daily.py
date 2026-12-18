@@ -1,17 +1,19 @@
-"""SafeDeen 24/7 GitHub Actions daily social poster using a single COMPOSIO_API_KEY."""
+"""SafeDeen 24/7 GitHub Actions daily social poster using Composio MCP (ck_* consumer key)."""
 import datetime
 import json
 import os
+import re
 import sys
 import requests
-from composio import Composio
 
 QUEUE_FILE = "queue.json"
+MCP_URL = "https://connect.composio.dev/mcp"
+
 IG_ACCOUNT = "instagram_geront-ray"
 IG_USER_ID = "26891715713836630"
 FB_ACCOUNT = "facebook_veneer-carum"
 FB_PAGE_ID = "1243162428874762"
-YT_ACCOUNT = "youtube_solar-horror"
+YT_ACCOUNT = "youtube_appius-keta"
 PIN_ACCOUNT = "pinterest_pulp-dirian"
 PIN_BOARD_ID = "1136173880934334226"
 
@@ -29,6 +31,66 @@ def load_queue():
 def save_queue(data):
     with open(QUEUE_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
+
+
+def call_composio_mcp(api_key: str, tool_name: str, arguments: dict, timeout: int = 120) -> dict:
+    headers = {
+        "x-consumer-api-key": api_key,
+        "Content-Type": "application/json",
+        "Accept": "application/json, text/event-stream",
+    }
+    payload = {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "tools/call",
+        "params": {"name": tool_name, "arguments": arguments},
+    }
+    r = requests.post(MCP_URL, headers=headers, json=payload, timeout=timeout)
+    r.raise_for_status()
+
+    rpc_res = None
+    match = re.search(r"data:\s*(\{.*\})", r.text, re.DOTALL)
+    if match:
+        candidate = match.group(1).strip()
+        try:
+            rpc_res = json.loads(candidate)
+        except Exception:
+            for part in candidate.split("\n\nevent:"):
+                try:
+                    rpc_res = json.loads(part.strip())
+                    break
+                except Exception:
+                    pass
+    if rpc_res is None:
+        for line in r.text.splitlines():
+            line = line.strip()
+            if line.startswith("data:"):
+                try:
+                    rpc_res = json.loads(line[5:].strip())
+                    break
+                except Exception:
+                    pass
+    if rpc_res is None:
+        rpc_res = r.json()
+
+    if "error" in rpc_res:
+        raise RuntimeError(f"Composio MCP error: {rpc_res['error']}")
+    text = rpc_res["result"]["content"][0]["text"]
+    return json.loads(text)
+
+
+def exec_tool(api_key: str, tool_slug: str, account: str, arguments: dict, thought: str) -> dict:
+    res = call_composio_mcp(
+        api_key,
+        "COMPOSIO_MULTI_EXECUTE_TOOL",
+        {
+            "sync_response_to_workbench": False,
+            "thought": thought,
+            "tools": [{"tool_slug": tool_slug, "account": account, "arguments": arguments}],
+        },
+        timeout=150,
+    )
+    return res["data"]["results"][0]["response"]
 
 
 def delete_github_media_file(media_repo: str, relpath: str, token: str) -> bool:
@@ -93,26 +155,30 @@ def cleanup_expired_media(queue: list, today_str: str, media_repo: str) -> bool:
     return changed
 
 
-def publish_item(client: Composio, item: dict, raw_base: str, today: str) -> bool:
+def publish_item(api_key: str, item: dict, raw_base: str, today: str) -> bool:
     video_url = f"{raw_base}/{item['video_relpath']}"
     cover_url = f"{raw_base}/{item['poster_relpath']}" if item.get("poster_relpath") else None
     results = {}
 
     # 1. Facebook Page
     try:
-        fb = client.tools.execute(
+        fb = exec_tool(
+            api_key,
             "FACEBOOK_CREATE_VIDEO_POST",
-            arguments={
+            FB_ACCOUNT,
+            {
                 "page_id": FB_PAGE_ID,
                 "file_url": video_url,
                 "title": item["title"],
                 "description": item["caption"],
                 "published": True,
             },
-            connected_account_id=FB_ACCOUNT,
-            dangerously_skip_version_check=True,
+            "Publish scheduled SafeDeen video to Facebook Page.",
         )
-        results["facebook"] = fb
+        if fb.get("successful") is False:
+            results["facebook_error"] = fb
+        else:
+            results["facebook"] = fb
     except Exception as exc:
         results["facebook_error"] = str(exc)
 
@@ -127,76 +193,94 @@ def publish_item(client: Composio, item: dict, raw_base: str, today: str) -> boo
         }
         if cover_url:
             ig_args["cover_url"] = cover_url
-        ig_c = client.tools.execute(
+        ig_c = exec_tool(
+            api_key,
             "INSTAGRAM_POST_IG_USER_MEDIA",
-            arguments=ig_args,
-            connected_account_id=IG_ACCOUNT,
-            dangerously_skip_version_check=True,
+            IG_ACCOUNT,
+            ig_args,
+            "Create Instagram Reel media container.",
         )
         cid = (ig_c.get("data") or {}).get("id")
         if cid:
-            ig_p = client.tools.execute(
+            ig_p = exec_tool(
+                api_key,
                 "INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH",
-                arguments={
+                IG_ACCOUNT,
+                {
                     "ig_user_id": IG_USER_ID,
-                    "creation_id": cid,
+                    "creation_id": str(cid),
                     "max_wait_seconds": 120,
                     "poll_interval_seconds": 5,
                 },
-                connected_account_id=IG_ACCOUNT,
-                dangerously_skip_version_check=True,
+                "Publish Instagram Reel media container.",
             )
-            results["instagram"] = ig_p
+            if ig_p.get("successful") is False:
+                results["instagram_error"] = ig_p
+            else:
+                results["instagram"] = ig_p
         else:
             results["instagram_error"] = ig_c
     except Exception as exc:
         results["instagram_error"] = str(exc)
 
-    # 3. YouTube Shorts (download MP4 locally for upload)
-    tmp_mp4 = f"/tmp/{item['slug']}.mp4"
+    # 3. YouTube Shorts (download inside Composio workbench and upload)
     try:
-        r = requests.get(video_url, timeout=120)
-        r.raise_for_status()
-        with open(tmp_mp4, "wb") as f:
-            f.write(r.content)
-
         yt_title = (item["title"][:88] + " #Shorts") if "#Shorts" not in item["title"] else item["title"][:100]
-        yt = client.tools.execute(
-            "YOUTUBE_UPLOAD_VIDEO",
-            arguments={
-                "title": yt_title,
-                "description": item["caption"],
-                "tags": ["SafeDeen", "MuslimParenting", "Quran", "Shorts"],
-                "categoryId": "27",
-                "privacyStatus": "public",
-                "videoFilePath": tmp_mp4,
+        wb_code = f"""
+import json, requests
+r = requests.get({json.dumps(video_url)}, timeout=120)
+r.raise_for_status()
+local_path = "/tmp/{item['slug']}.mp4"
+with open(local_path, "wb") as f:
+    f.write(r.content)
+yt_res, yt_err = run_composio_tool(
+    "YOUTUBE_UPLOAD_VIDEO",
+    {{
+        "title": {json.dumps(yt_title)},
+        "description": {json.dumps(item["caption"])},
+        "tags": ["SafeDeen", "MuslimParenting", "Quran", "Shorts"],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "videoFilePath": local_path,
+    }},
+    account={json.dumps(YT_ACCOUNT)},
+)
+print(json.dumps({{"res": yt_res, "err": yt_err}}))
+"""
+        wb_out = call_composio_mcp(
+            api_key,
+            "COMPOSIO_REMOTE_WORKBENCH",
+            {
+                "session_id": "safedeen_daily",
+                "thought": "Download Reel MP4 and upload to YouTube Shorts.",
+                "code_to_execute": wb_code,
             },
-            connected_account_id=YT_ACCOUNT,
-            dangerously_skip_version_check=True,
+            timeout=180,
         )
-        results["youtube"] = yt
+        results["youtube"] = wb_out.get("data", {})
     except Exception as exc:
         results["youtube_error"] = str(exc)
-    finally:
-        if os.path.exists(tmp_mp4):
-            os.remove(tmp_mp4)
 
     # 4. Pinterest Pin
     if cover_url:
         try:
-            pin = client.tools.execute(
+            pin = exec_tool(
+                api_key,
                 "PINTEREST_CREATE_PIN",
-                arguments={
+                PIN_ACCOUNT,
+                {
                     "board_id": PIN_BOARD_ID,
                     "title": item["title"][:100],
                     "description": item["caption"][:740],
                     "link": "https://safedeen.com",
                     "media_source": {"source_type": "image_url", "url": cover_url},
                 },
-                connected_account_id=PIN_ACCOUNT,
-                dangerously_skip_version_check=True,
+                "Create Pinterest Pin for scheduled SafeDeen Reel.",
             )
-            results["pinterest"] = pin
+            if pin.get("successful") is False:
+                results["pinterest_error"] = pin
+            else:
+                results["pinterest"] = pin
         except Exception as exc:
             results["pinterest_error"] = str(exc)
 
@@ -239,10 +323,10 @@ def main():
             save_queue(queue)
         return
 
-    client = Composio(api_key=os.environ["COMPOSIO_API_KEY"])
+    api_key = os.environ["COMPOSIO_API_KEY"].strip()
     all_failed = True
     for item in due[:MAX_PER_RUN]:
-        if publish_item(client, item, raw_base, today):
+        if publish_item(api_key, item, raw_base, today):
             all_failed = False
         changed = True
 
