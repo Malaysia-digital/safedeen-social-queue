@@ -203,6 +203,7 @@ def publish_item(client: Composio, item: dict, raw_base: str, today: str) -> Non
     item["published_date"] = today
     item["results"] = results
     print("Published:", item["slug"])
+    print("Results:", json.dumps(results, indent=2, ensure_ascii=False))
 
 
 def main():
@@ -214,10 +215,17 @@ def main():
     today = (datetime.datetime.utcnow() + datetime.timedelta(hours=8)).strftime("%Y-%m-%d")
     media_repo = os.environ.get("MEDIA_REPO", "Malaysia-digital/safedeen-media")
     raw_base = f"https://raw.githubusercontent.com/{media_repo}/main"
+    force_one = os.environ.get("FORCE_ONE", "").lower() == "true"
 
     changed = cleanup_expired_media(queue, today, media_repo)
 
     due = [x for x in queue if x.get("status") == "pending" and x.get("target_date", today) <= today]
+    if not due and force_one:
+        pending = [x for x in queue if x.get("status") == "pending"]
+        if pending:
+            due = [pending[0]]
+            print(f"FORCE_ONE enabled: testing next pending item {pending[0]['id']} ({pending[0]['slug']})")
+
     if not due:
         print(f"No due pending items for {today}.")
         if changed:
