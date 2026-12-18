@@ -1,4 +1,4 @@
-name: SafeDeen Daily Social Poster (1/Day)
+name: SafeDeen Daily Social Poster (FB, IG, YT, Pinterest)
 
 on:
   schedule:
@@ -22,10 +22,10 @@ jobs:
       - name: Install dependencies
         run: pip install composio requests
 
-      - name: Publish next queued post via Composio
+      - name: Publish due posts & clean up >5 day media
         env:
-          REPO_OWNER: ${{ github.repository_owner }}
-          REPO_NAME: ${{ github.event.repository.name }}
+          MEDIA_REPO: Malaysia-digital/safedeen-media
+          MEDIA_GH_TOKEN: ${{ secrets.MEDIA_GH_TOKEN }}
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
         run: python scripts/post_daily.py
 
@@ -35,6 +35,6 @@ jobs:
             git config user.name "SafeDeen Bot"
             git config user.email "bot@safedeen.com"
             git add queue.json
-            git diff --staged --quiet || git commit -m "Mark daily post published [skip ci]"
+            git diff --staged --quiet || git commit -m "Mark daily post published / cleaned [skip ci]"
             git push
           fi
