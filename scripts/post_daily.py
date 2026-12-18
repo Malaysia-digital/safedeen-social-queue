@@ -2,6 +2,7 @@
 import datetime
 import json
 import os
+import sys
 import requests
 from composio import Composio
 
@@ -92,7 +93,7 @@ def cleanup_expired_media(queue: list, today_str: str, media_repo: str) -> bool:
     return changed
 
 
-def publish_item(client: Composio, item: dict, raw_base: str, today: str) -> None:
+def publish_item(client: Composio, item: dict, raw_base: str, today: str) -> bool:
     video_url = f"{raw_base}/{item['video_relpath']}"
     cover_url = f"{raw_base}/{item['poster_relpath']}" if item.get("poster_relpath") else None
     results = {}
@@ -199,11 +200,17 @@ def publish_item(client: Composio, item: dict, raw_base: str, today: str) -> Non
         except Exception as exc:
             results["pinterest_error"] = str(exc)
 
-    item["status"] = "published"
-    item["published_date"] = today
-    item["results"] = results
-    print("Published:", item["slug"])
+    print("Item:", item["slug"])
     print("Results:", json.dumps(results, indent=2, ensure_ascii=False))
+    succeeded = any(k in results for k in ("facebook", "instagram", "youtube", "pinterest"))
+    if succeeded:
+        item["status"] = "published"
+        item["published_date"] = today
+        item["results"] = results
+    else:
+        item["last_error_date"] = today
+        item["last_results"] = results
+    return succeeded
 
 
 def main():
@@ -233,12 +240,17 @@ def main():
         return
 
     client = Composio(api_key=os.environ["COMPOSIO_API_KEY"])
+    all_failed = True
     for item in due[:MAX_PER_RUN]:
-        publish_item(client, item, raw_base, today)
+        if publish_item(client, item, raw_base, today):
+            all_failed = False
         changed = True
 
     if changed:
         save_queue(queue)
+
+    if all_failed:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
