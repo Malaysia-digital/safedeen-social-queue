@@ -9,11 +9,11 @@ import requests
 QUEUE_FILE = "queue.json"
 MCP_URL = "https://connect.composio.dev/mcp"
 
-IG_ACCOUNT = "instagram_geront-ray"
+IG_ACCOUNT = "instagram_levi-cot"
 IG_USER_ID = "26891715713836630"
-FB_ACCOUNT = "facebook_veneer-carum"
+FB_ACCOUNT = "facebook_shiite-amhar"
 FB_PAGE_ID = "1243162428874762"
-YT_ACCOUNT = "youtube_solar-horror"
+YT_ACCOUNT = "youtube_chair-cheap"
 PIN_ACCOUNT = "pinterest_pulp-dirian"
 PIN_BOARD_ID = "1136173880934334226"
 
