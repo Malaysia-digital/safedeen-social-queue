@@ -46,7 +46,85 @@
     "caption": "Your child keeps saying 'Gyatt' — here is what it actually means.\n\nMeaning: Exclamation reacting to someone's body, popularized by streamers.\nWhy it harms: Normalizes objectifying comments and lowers modesty (haya).\n\nSurah An-Nur 24:30: Lower your gaze and guard your modesty.\n\nMove to SafeDeen.com — Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
     "video_relpath": "2026-12-19-cmp037-08-vdo2/reel_opt.mp4",
     "poster_relpath": "2026-12-19-cmp037-08-vdo2/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-19",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "29794294380203548"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 25.8s (6 status checks)",
+          "id": "18166520494500185"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_ptpHFSZpbWAL",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: bc941454-af74-4559-b854-88d3408465ab]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-19T05:51:22",
+          "creative_type": "REGULAR",
+          "description": "Your child keeps saying 'Gyatt' â here is what it actually means.\n\nMeaning: Exclamation reacting to someone's body, popularized by streamers.\nWhy it harms: Normalizes objectifying comments and lowers modesty (haya).\n\nSurah An-Nur 24:30: Lower your gaze and guard your modesty.\n\nMove to SafeDeen.com â Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
+          "dominant_color": null,
+          "id": "1136173812281335133",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/d4/68/0e/d4680ee7c5d6f2cea148eeb751108c12.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/d4/68/0e/d4680ee7c5d6f2cea148eeb751108c12.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/d4/68/0e/d4680ee7c5d6f2cea148eeb751108c12.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/d4/68/0e/d4680ee7c5d6f2cea148eeb751108c12.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "Your child keeps saying 'Gyatt' â here is what it actually means. #Shorts"
+        }
+      }
+    }
   },
   {
     "id": "MP-20",
