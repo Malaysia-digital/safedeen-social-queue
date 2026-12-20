@@ -134,7 +134,85 @@
     "caption": "I will not accept repeating rumors without verifying the truth.\n\nيَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن جَآءَكُمْ فَاسِقٌۢ بِنَبَإٍ فَتَبَيَّنُوٓا۟ أَن تُصِيبُوا۟ قَوْمًۢا بِجَهَـٰلَةٍ فَتُصْبِحُوا۟ عَلَىٰ مَا فَعَلْتُمْ نَـٰدِمِينَ\n\"O you who have believed, if there comes to you a disobedient one with information, investigate, lest you harm a people out of ignorance and become, over what you have done, regretful.\"\nSource: Surah Al-Hujurat (49:6) (https://quran.com/49/6)\n\n#SafeDeen #MuslimParents #Quran #IslamicReminders",
     "video_relpath": "2026-12-02-cmp036-20-49-6/reel_opt.mp4",
     "poster_relpath": "2026-12-02-cmp036-20-49-6/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-20",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "1702962031228896"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 25.8s (6 status checks)",
+          "id": "18358405753281402"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_hHk7qKrLyHEb",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: ddcae12a-4dbb-42fb-af70-32421c929ac1]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-20T05:49:22",
+          "creative_type": "REGULAR",
+          "description": "I will not accept repeating rumors without verifying the truth.\n\nÙÙÙÙ°ÙØ£ÙÙÙÙÙÙØ§ Ù±ÙÙÙØ°ÙÙÙÙ Ø¡ÙØ§ÙÙÙÙÙÙØ§Û Ø¥ÙÙ Ø¬ÙØ§ÙØ¡ÙÙÙÙÙ ÙÙØ§Ø³ÙÙÙÛ¢ Ø¨ÙÙÙØ¨ÙØ¥Ù ÙÙØªÙØ¨ÙÙÙÙÙÙÙÙØ§Û Ø£ÙÙ ØªÙØµÙÙØ¨ÙÙØ§Û ÙÙÙÙÙÙÛ¢Ø§ Ø¨ÙØ¬ÙÙÙÙÙ°ÙÙØ©Ù ÙÙØªÙØµÙØ¨ÙØ­ÙÙØ§Û Ø¹ÙÙÙÙÙ° ÙÙØ§ ÙÙØ¹ÙÙÙØªÙÙÙ ÙÙÙÙ°Ø¯ÙÙÙÙÙÙ\n\"O you who have believed, if there comes to you a disobedient one with information, investigate, lest you harm a people out of ignorance and become, over what you have done, regretful.\"\nSource: Surah Al-Hujurat (49:6) (https://quran.com/49/6)\n\n#SafeDeen #MuslimParents #Quran #IslamicReminders",
+          "dominant_color": null,
+          "id": "1136173812281414125",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/25/29/8f/25298f6cca155df3bdf22d1f393dbd26.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/25/29/8f/25298f6cca155df3bdf22d1f393dbd26.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/25/29/8f/25298f6cca155df3bdf22d1f393dbd26.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/25/29/8f/25298f6cca155df3bdf22d1f393dbd26.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "I will not accept repeating rumors without verifying the truth."
+        }
+      }
+    }
   },
   {
     "id": "cmp037-09",
@@ -144,7 +222,85 @@
     "caption": "Your child keeps saying 'Mewing' — here is what it actually means.\n\nMeaning: Trend where kids press their tongue to their palate and refuse to speak.\nWhy it harms: Turns looks-obsession and ignoring parents/teachers into a meme.\n\nSurah At-Tin 95:4: We created man in the best of stature.\n\nMove to SafeDeen.com — Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
     "video_relpath": "2026-12-20-cmp037-09-vdo2/reel_opt.mp4",
     "poster_relpath": "2026-12-20-cmp037-09-vdo2/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-20",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "1486846002869130"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 26.0s (6 status checks)",
+          "id": "18089471012336286"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_6szyMeFYiTIw",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: 670dec77-283f-4717-a3f0-526997d5a7e0]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-20T05:50:42",
+          "creative_type": "REGULAR",
+          "description": "Your child keeps saying 'Mewing' â here is what it actually means.\n\nMeaning: Trend where kids press their tongue to their palate and refuse to speak.\nWhy it harms: Turns looks-obsession and ignoring parents/teachers into a meme.\n\nSurah At-Tin 95:4: We created man in the best of stature.\n\nMove to SafeDeen.com â Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
+          "dominant_color": null,
+          "id": "1136173812281414183",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/55/79/a9/5579a9ea16b73b3a68c93e1d11c8f47e.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/55/79/a9/5579a9ea16b73b3a68c93e1d11c8f47e.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/55/79/a9/5579a9ea16b73b3a68c93e1d11c8f47e.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/55/79/a9/5579a9ea16b73b3a68c93e1d11c8f47e.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "Your child keeps saying 'Mewing' â here is what it actually means. #Shorts"
+        }
+      }
+    }
   },
   {
     "id": "MP-21",
