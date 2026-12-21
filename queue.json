@@ -310,7 +310,85 @@
     "caption": "I will not accept unchecked rage—real strength is restraint & pardon.\n\nٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَـٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ ۗ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ\n\"Who spend [in the cause of Allāh] during ease and hardship and who restrain anger and who pardon the people - and Allāh loves the doers of good;\"\nSource: Surah Ali 'Imran (3:134) (https://quran.com/3/134)\n\n#SafeDeen #MuslimParents #Quran #IslamicReminders",
     "video_relpath": "2026-12-02-cmp036-21-3-134/reel_opt.mp4",
     "poster_relpath": "2026-12-02-cmp036-21-3-134/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-21",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "1142917341841795"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 20.6s (5 status checks)",
+          "id": "18218886550362436"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_p26WkNTuXz9k",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: 8e6efdf9-bdf4-4d43-912e-b2970c493609]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-21T06:40:51",
+          "creative_type": "REGULAR",
+          "description": "I will not accept unchecked rageâreal strength is restraint & pardon.\n\nÙ±ÙÙÙØ°ÙÙÙÙ ÙÙÙÙÙÙÙÙÙÙ ÙÙÙ Ù±ÙØ³ÙÙØ±ÙÙØ§ÙØ¡Ù ÙÙÙ±ÙØ¶ÙÙØ±ÙÙØ§ÙØ¡Ù ÙÙÙ±ÙÙÙÙÙÙ°Ø¸ÙÙÙÙÙÙ Ù±ÙÙØºÙÙÙØ¸Ù ÙÙÙ±ÙÙØ¹ÙØ§ÙÙÙÙÙ Ø¹ÙÙÙ Ù±ÙÙÙÙØ§Ø³Ù Û ÙÙÙ±ÙÙÙÙÙÙ ÙÙØ­ÙØ¨ÙÙ Ù±ÙÙÙÙØ­ÙØ³ÙÙÙÙÙÙ\n\"Who spend [in the cause of AllÄh] during ease and hardship and who restrain anger and who pardon the people - and AllÄh loves the doers of good;\"\nSource: Surah Ali 'Imran (3:134) (https://quran.com/3/134)\n\n#SafeDeen #MuslimParents #Quran #IslamicReminders",
+          "dominant_color": null,
+          "id": "1136173812281500307",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/90/dd/6b/90dd6bd748a61ade66bdb635e83501f2.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/90/dd/6b/90dd6bd748a61ade66bdb635e83501f2.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/90/dd/6b/90dd6bd748a61ade66bdb635e83501f2.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/90/dd/6b/90dd6bd748a61ade66bdb635e83501f2.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "I will not accept unchecked rageâreal strength is restraint & pardon."
+        }
+      }
+    }
   },
   {
     "id": "cmp037-10",
@@ -320,7 +398,85 @@
     "caption": "Your child keeps saying 'Looksmaxxing' — here is what it actually means.\n\nMeaning: Obsessing over facial features and appearance at a young age.\nWhy it harms: Breeds insecurity and vanity instead of inner character (taqwa).\n\nSahih Muslim 2564: Allah looks at your hearts and deeds, not your forms.\n\nMove to SafeDeen.com — Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
     "video_relpath": "2026-12-21-cmp037-10-vdo2/reel_opt.mp4",
     "poster_relpath": "2026-12-21-cmp037-10-vdo2/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-21",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "1136145982739463"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 25.7s (6 status checks)",
+          "id": "18122208797021238"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_N_VBlyI8BH-_",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: 27d1294b-8c63-472f-8c8c-dbdc223e13ca]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-21T06:42:09",
+          "creative_type": "REGULAR",
+          "description": "Your child keeps saying 'Looksmaxxing' â here is what it actually means.\n\nMeaning: Obsessing over facial features and appearance at a young age.\nWhy it harms: Breeds insecurity and vanity instead of inner character (taqwa).\n\nSahih Muslim 2564: Allah looks at your hearts and deeds, not your forms.\n\nMove to SafeDeen.com â Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
+          "dominant_color": null,
+          "id": "1136173812281500351",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/96/e5/22/96e5220aff04d48d12f59f6a49c8d878.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/96/e5/22/96e5220aff04d48d12f59f6a49c8d878.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/96/e5/22/96e5220aff04d48d12f59f6a49c8d878.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/96/e5/22/96e5220aff04d48d12f59f6a49c8d878.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "Your child keeps saying 'Looksmaxxing' â here is what it actually means. #Shorts"
+        }
+      }
+    }
   },
   {
     "id": "MP-22",
