@@ -486,7 +486,85 @@
     "caption": "I will not accept forgetting 'InshaAllah' when making plans.\n\nوَلَا تَقُولَنَّ لِشَا۟ىْءٍ إِنِّى فَاعِلٌ ذَٰلِكَ غَدًا\n\"And never say of anything, \"Indeed, I will do that tomorrow,\"\"\nSource: Surah Al-Kahf (18:23) (https://quran.com/18/23)\n\n#SafeDeen #MuslimParents #Quran #IslamicReminders",
     "video_relpath": "2026-12-02-cmp036-22-18-23/reel_opt.mp4",
     "poster_relpath": "2026-12-02-cmp036-22-18-23/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-22",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "1180988394512591"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 26.0s (6 status checks)",
+          "id": "18023920100977507"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_Nt91UgehMUaG",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: 0f14d3d5-9ba8-4847-9802-391dd10c6ac8]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-22T07:12:28",
+          "creative_type": "REGULAR",
+          "description": "I will not accept forgetting 'InshaAllah' when making plans.\n\nÙÙÙÙØ§ ØªÙÙÙÙÙÙÙÙÙ ÙÙØ´ÙØ§ÛÙÙØ¡Ù Ø¥ÙÙÙÙÙ ÙÙØ§Ø¹ÙÙÙ Ø°ÙÙ°ÙÙÙÙ ØºÙØ¯ÙØ§\n\"And never say of anything, \"Indeed, I will do that tomorrow,\"\"\nSource: Surah Al-Kahf (18:23) (https://quran.com/18/23)\n\n#SafeDeen #MuslimParents #Quran #IslamicReminders",
+          "dominant_color": null,
+          "id": "1136173812281584428",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/64/27/d5/6427d52a80475d43a3d69e5dcfbd6985.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/64/27/d5/6427d52a80475d43a3d69e5dcfbd6985.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/64/27/d5/6427d52a80475d43a3d69e5dcfbd6985.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/64/27/d5/6427d52a80475d43a3d69e5dcfbd6985.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "I will not accept forgetting 'InshaAllah' when making plans."
+        }
+      }
+    }
   },
   {
     "id": "cmp037-11",
@@ -496,7 +574,85 @@
     "caption": "Your child keeps saying 'Brainrot' — here is what it actually means.\n\nMeaning: Literally proud of consuming mindless, low-IQ internet slop.\nWhy it harms: Celebrates wasting the intellect (aql) Allah gifted us.\n\nSurah Al-Baqarah 2:44: Will you not use your reason (ta'qilun)?\n\nMove to SafeDeen.com — Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
     "video_relpath": "2026-12-22-cmp037-11-vdo2/reel_opt.mp4",
     "poster_relpath": "2026-12-22-cmp037-11-vdo2/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-22",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "1479740093770951"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 25.9s (6 status checks)",
+          "id": "17973149157235330"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_43-7ptO8tOcU",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: 237aa4d3-1856-4b09-a34a-dc82b6f26b32]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-22T07:13:47",
+          "creative_type": "REGULAR",
+          "description": "Your child keeps saying 'Brainrot' â here is what it actually means.\n\nMeaning: Literally proud of consuming mindless, low-IQ internet slop.\nWhy it harms: Celebrates wasting the intellect (aql) Allah gifted us.\n\nSurah Al-Baqarah 2:44: Will you not use your reason (ta'qilun)?\n\nMove to SafeDeen.com â Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
+          "dominant_color": null,
+          "id": "1136173812281584497",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/0f/27/47/0f274726504d094c8c05f46b2f25aeb2.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/0f/27/47/0f274726504d094c8c05f46b2f25aeb2.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/0f/27/47/0f274726504d094c8c05f46b2f25aeb2.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/0f/27/47/0f274726504d094c8c05f46b2f25aeb2.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "Your child keeps saying 'Brainrot' â here is what it actually means. #Shorts"
+        }
+      }
+    }
   },
   {
     "id": "MP-23",
