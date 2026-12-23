@@ -662,7 +662,85 @@
     "caption": "I will not accept chasing peace everywhere except in Allah's remembrance.\n\nٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ\n\"Those who have believed and whose hearts are assured by the remembrance of Allāh. Unquestionably, by the remembrance of Allāh hearts are assured.\"\"\nSource: Surah Ar-Ra'd (13:28) (https://quran.com/13/28)\n\n#SafeDeen #MuslimParents #Quran #IslamicReminders",
     "video_relpath": "2026-12-02-cmp036-23-13-28/reel_opt.mp4",
     "poster_relpath": "2026-12-02-cmp036-23-13-28/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-23",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "2688761138223200"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 20.6s (5 status checks)",
+          "id": "18115352912255192"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_nQkBJ74GeTua",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: 956bbf09-ad11-42cd-bbaa-2056ca9c8dac]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-23T06:47:11",
+          "creative_type": "REGULAR",
+          "description": "I will not accept chasing peace everywhere except in Allah's remembrance.\n\nÙ±ÙÙÙØ°ÙÙÙÙ Ø¡ÙØ§ÙÙÙÙÙØ§Û ÙÙØªÙØ·ÙÙÙØ¦ÙÙÙÙ ÙÙÙÙÙØ¨ÙÙÙÙ Ø¨ÙØ°ÙÙÙØ±Ù Ù±ÙÙÙÙÙÙ Û Ø£ÙÙÙØ§ Ø¨ÙØ°ÙÙÙØ±Ù Ù±ÙÙÙÙÙÙ ØªÙØ·ÙÙÙØ¦ÙÙÙÙ Ù±ÙÙÙÙÙÙÙØ¨Ù\n\"Those who have believed and whose hearts are assured by the remembrance of AllÄh. Unquestionably, by the remembrance of AllÄh hearts are assured.\"\"\nSource: Surah Ar-Ra'd (13:28) (https://quran.com/13/28)\n\n#SafeDeen #MuslimParents #Quran #IslamicReminders",
+          "dominant_color": null,
+          "id": "1136173812281662959",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/6e/e0/15/6ee015062b101eade8183593c53e002b.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/6e/e0/15/6ee015062b101eade8183593c53e002b.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/6e/e0/15/6ee015062b101eade8183593c53e002b.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/6e/e0/15/6ee015062b101eade8183593c53e002b.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "I will not accept chasing peace everywhere except in Allah's remembrance."
+        }
+      }
+    }
   },
   {
     "id": "cmp037-12",
@@ -672,7 +750,85 @@
     "caption": "Your child keeps saying 'NPC' — here is what it actually means.\n\nMeaning: Calling real people 'Non-Player Characters' as if they don't matter.\nWhy it harms: Dehumanizes others and weakens empathy.\n\nSahih al-Bukhari 6011: Believers are like one body in mercy.\n\nMove to SafeDeen.com — Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
     "video_relpath": "2026-12-23-cmp037-12-vdo2/reel_opt.mp4",
     "poster_relpath": "2026-12-23-cmp037-12-vdo2/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-23",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "1642492317180484"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 25.7s (6 status checks)",
+          "id": "17920379757622849"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_EB7AizRkqYhr",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: 939c544f-2607-44ed-b01b-94e7766268b2]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-23T06:48:31",
+          "creative_type": "REGULAR",
+          "description": "Your child keeps saying 'NPC' â here is what it actually means.\n\nMeaning: Calling real people 'Non-Player Characters' as if they don't matter.\nWhy it harms: Dehumanizes others and weakens empathy.\n\nSahih al-Bukhari 6011: Believers are like one body in mercy.\n\nMove to SafeDeen.com â Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
+          "dominant_color": null,
+          "id": "1136173812281662999",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/8b/84/80/8b8480e9b9bcc1794f83b639646bca52.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/8b/84/80/8b8480e9b9bcc1794f83b639646bca52.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/8b/84/80/8b8480e9b9bcc1794f83b639646bca52.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/8b/84/80/8b8480e9b9bcc1794f83b639646bca52.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "Your child keeps saying 'NPC' â here is what it actually means. #Shorts"
+        }
+      }
+    }
   },
   {
     "id": "MP-24",
