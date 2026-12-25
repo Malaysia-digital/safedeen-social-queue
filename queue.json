@@ -1014,7 +1014,85 @@
     "caption": "I will not accept judging anyone by race, wealth, or status.\n\nيَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَـٰكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَـٰكُمْ شُعُوبًا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌ\n\"O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allāh is the most righteous of you. Indeed, Allāh is Knowing and Aware.\"\nSource: Surah Al-Hujurat (49:13) (https://quran.com/49/13)\n\n#SafeDeen #MuslimParents #Quran #IslamicReminders",
     "video_relpath": "2026-12-02-cmp036-25-49-13/reel_opt.mp4",
     "poster_relpath": "2026-12-02-cmp036-25-49-13/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-25",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "1844637766766713"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 30.8s (7 status checks)",
+          "id": "18174352159486115"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_pNfsJjuyrtqS",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: a66b9789-dc68-43ee-8bf8-77490b223268]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-25T07:15:07",
+          "creative_type": "REGULAR",
+          "description": "I will not accept judging anyone by race, wealth, or status.\n\nÙÙÙÙ°ÙØ£ÙÙÙÙÙÙØ§ Ù±ÙÙÙÙØ§Ø³Ù Ø¥ÙÙÙÙØ§ Ø®ÙÙÙÙÙÙÙÙÙ°ÙÙÙ ÙÙÙÙ Ø°ÙÙÙØ±Ù ÙÙØ£ÙÙØ«ÙÙÙ° ÙÙØ¬ÙØ¹ÙÙÙÙÙÙÙ°ÙÙÙÙ Ø´ÙØ¹ÙÙØ¨ÙØ§ ÙÙÙÙØ¨ÙØ§ÙØ¦ÙÙÙ ÙÙØªÙØ¹ÙØ§Ø±ÙÙÙÙÙØ§Û Û Ø¥ÙÙÙÙ Ø£ÙÙÙØ±ÙÙÙÙÙÙÙ Ø¹ÙÙØ¯Ù Ù±ÙÙÙÙÙÙ Ø£ÙØªÙÙÙÙÙ°ÙÙÙÙ Û Ø¥ÙÙÙÙ Ù±ÙÙÙÙÙÙ Ø¹ÙÙÙÙÙÙ Ø®ÙØ¨ÙÙØ±Ù\n\"O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of AllÄh is the most righteous of you. Indeed, AllÄh is Knowing and Aware.\"\nSource: Surah Al-Hujurat (49:13) (https://quran.com/49/13)\n\n#SafeDeen #MuslimParents #Quran #IslamicReminders",
+          "dominant_color": null,
+          "id": "1136173812281812905",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/43/4c/90/434c901b3ace233443578031d6329576.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/43/4c/90/434c901b3ace233443578031d6329576.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/43/4c/90/434c901b3ace233443578031d6329576.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/43/4c/90/434c901b3ace233443578031d6329576.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "I will not accept judging anyone by race, wealth, or status."
+        }
+      }
+    }
   },
   {
     "id": "cmp037-14",
@@ -1024,7 +1102,85 @@
     "caption": "Your child keeps saying 'Beta' — here is what it actually means.\n\nMeaning: Insulting peers as 'weak' or 'inferior.'\nWhy it harms: Encourages mockery and name-calling.\n\nSurah Al-Hujurat 49:11: Do not insult one another with offensive nicknames.\n\nMove to SafeDeen.com — Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
     "video_relpath": "2026-12-25-cmp037-14-vdo2/reel_opt.mp4",
     "poster_relpath": "2026-12-25-cmp037-14-vdo2/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-25",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "2087230451940386"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 30.8s (7 status checks)",
+          "id": "18142039753658068"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_niyQMwgwtIe4",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: 428d3f84-0b26-458e-8dd6-d015404350cf]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-25T07:16:30",
+          "creative_type": "REGULAR",
+          "description": "Your child keeps saying 'Beta' â here is what it actually means.\n\nMeaning: Insulting peers as 'weak' or 'inferior.'\nWhy it harms: Encourages mockery and name-calling.\n\nSurah Al-Hujurat 49:11: Do not insult one another with offensive nicknames.\n\nMove to SafeDeen.com â Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
+          "dominant_color": null,
+          "id": "1136173812281812937",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/95/61/9d/95619d83eabce5af8988c5f13027f811.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/95/61/9d/95619d83eabce5af8988c5f13027f811.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/95/61/9d/95619d83eabce5af8988c5f13027f811.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/95/61/9d/95619d83eabce5af8988c5f13027f811.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "Your child keeps saying 'Beta' â here is what it actually means. #Shorts"
+        }
+      }
+    }
   },
   {
     "id": "MP-26",
