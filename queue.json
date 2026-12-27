@@ -1366,7 +1366,85 @@
     "caption": "I will not accept harshness toward orphans or weaker children.\n\nفَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ\n\"So as for the orphan, do not oppress [him].\"\nSource: Surah Ad-Duha (93:9) (https://quran.com/93/9)\n\n#SafeDeen #MuslimParents #Quran #IslamicReminders",
     "video_relpath": "2026-12-02-cmp036-27-93-9/reel_opt.mp4",
     "poster_relpath": "2026-12-02-cmp036-27-93-9/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-27",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "1449357783641035"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 25.6s (6 status checks)",
+          "id": "18022070285977158"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_hRSEngzSB1so",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: 81ca1694-122e-4438-9d79-28d53afedfa1]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-27T06:46:25",
+          "creative_type": "REGULAR",
+          "description": "I will not accept harshness toward orphans or weaker children.\n\nÙÙØ£ÙÙÙÙØ§ Ù±ÙÙÙÙØªÙÙÙÙ ÙÙÙÙØ§ ØªÙÙÙÙÙØ±Ù\n\"So as for the orphan, do not oppress [him].\"\nSource: Surah Ad-Duha (93:9) (https://quran.com/93/9)\n\n#SafeDeen #MuslimParents #Quran #IslamicReminders",
+          "dominant_color": null,
+          "id": "1136173812281977042",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/22/05/b7/2205b79c8a891bea8a1669b6b58fa7eb.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/22/05/b7/2205b79c8a891bea8a1669b6b58fa7eb.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/22/05/b7/2205b79c8a891bea8a1669b6b58fa7eb.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/22/05/b7/2205b79c8a891bea8a1669b6b58fa7eb.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "I will not accept harshness toward orphans or weaker children."
+        }
+      }
+    }
   },
   {
     "id": "cmp037-16",
@@ -1376,7 +1454,85 @@
     "caption": "Your child keeps saying 'Cap / No Cap' — here is what it actually means.\n\nMeaning: Slang for lying ('cap') or telling the truth ('no cap').\nWhy it harms: Replaces clear, honest speech with constant meme-speak.\n\nSurah Al-Ahzab 33:70: Speak words of straightness and truth.\n\nMove to SafeDeen.com — Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
     "video_relpath": "2026-12-27-cmp037-16-vdo2/reel_opt.mp4",
     "poster_relpath": "2026-12-27-cmp037-16-vdo2/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-27",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "30597962746472160"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 25.7s (6 status checks)",
+          "id": "18439853146144058"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_xZ2zZAjQAIH5",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: 01a2c7c1-2648-456d-ad0a-330db340c578]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-27T06:47:42",
+          "creative_type": "REGULAR",
+          "description": "Your child keeps saying 'Cap / No Cap' â here is what it actually means.\n\nMeaning: Slang for lying ('cap') or telling the truth ('no cap').\nWhy it harms: Replaces clear, honest speech with constant meme-speak.\n\nSurah Al-Ahzab 33:70: Speak words of straightness and truth.\n\nMove to SafeDeen.com â Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
+          "dominant_color": null,
+          "id": "1136173812281977119",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/01/af/31/01af3180fe8cd39834a62f3c7209fe00.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/01/af/31/01af3180fe8cd39834a62f3c7209fe00.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/01/af/31/01af3180fe8cd39834a62f3c7209fe00.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/01/af/31/01af3180fe8cd39834a62f3c7209fe00.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "Your child keeps saying 'Cap / No Cap' â here is what it actually means. #Shorts"
+        }
+      }
+    }
   },
   {
     "id": "cmp037-17",
