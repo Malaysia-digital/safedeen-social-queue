@@ -1630,7 +1630,85 @@
     "caption": "Your child keeps saying 'Cooked' — here is what it actually means.\n\nMeaning: Saying 'I'm cooked' to mean doomed or hopeless.\nWhy it harms: Promotes dramatic helplessness instead of du'a and resilience.\n\nSurah Ash-Sharh 94:5: With hardship comes ease.\n\nMove to SafeDeen.com — Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
     "video_relpath": "2026-12-29-cmp037-18-vdo2/reel_opt.mp4",
     "poster_relpath": "2026-12-29-cmp037-18-vdo2/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-29",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "1156332707276109"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 61.5s (13 status checks)",
+          "id": "17971664702982271"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_I9mGbh_dTH8g",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: 9387e70d-d835-41a4-8320-cbedafe08d55]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-29T07:51:24",
+          "creative_type": "REGULAR",
+          "description": "Your child keeps saying 'Cooked' â here is what it actually means.\n\nMeaning: Saying 'I'm cooked' to mean doomed or hopeless.\nWhy it harms: Promotes dramatic helplessness instead of du'a and resilience.\n\nSurah Ash-Sharh 94:5: With hardship comes ease.\n\nMove to SafeDeen.com â Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
+          "dominant_color": null,
+          "id": "1136173812282150016",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/46/ed/7a/46ed7af5628991decaeda7d5da06c430.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/46/ed/7a/46ed7af5628991decaeda7d5da06c430.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/46/ed/7a/46ed7af5628991decaeda7d5da06c430.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/46/ed/7a/46ed7af5628991decaeda7d5da06c430.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "Your child keeps saying 'Cooked' â here is what it actually means. #Shorts"
+        }
+      }
+    }
   },
   {
     "id": "cmp037-19",
