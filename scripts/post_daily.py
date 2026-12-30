@@ -17,8 +17,27 @@ YT_ACCOUNT = "youtube_chair-cheap"
 PIN_ACCOUNT = "pinterest_enrich-savoy"
 PIN_BOARD_ID = "1136173880934334226"
 
-MAX_PER_RUN = 3
+MAX_PER_RUN = 1
 RETENTION_DAYS = 5
+
+
+def build_meta_caption(raw_caption: str) -> str:
+    """Clean outbound URLs and #Shorts tags for Meta (FB/IG) organic reach."""
+    text = re.sub(r"\(\s*https?://[^\s)]+\s*\)", "", raw_caption)
+    text = re.sub(r"https?://\S+", "", text)
+    text = re.sub(r"\bSafeDeen\.com\b", "SafeDeen", text, flags=re.IGNORECASE)
+    text = re.sub(r"\s*#Shorts\b", "", text, flags=re.IGNORECASE)
+    text = re.sub(r"[ \t]+\n", "\n", text)
+    text = re.sub(r"\n{3,}", "\n\n", text).strip()
+    cta = "Save this & share it with another Muslim parent!"
+    if "share" not in text.lower() and "save" not in text.lower():
+        text = f"{text}\n\n{cta}"
+    return text
+
+
+def clean_meta_title(raw_title: str) -> str:
+    """Remove #Shorts from titles used on Facebook."""
+    return re.sub(r"\s*#Shorts\b", "", raw_title, flags=re.IGNORECASE).strip()
 
 
 def load_queue():
@@ -164,22 +183,24 @@ def cleanup_expired_media(queue: list, today_str: str, media_repo: str) -> bool:
 def publish_item(api_key: str, item: dict, raw_base: str, today: str) -> bool:
     video_url = f"{raw_base}/{item['video_relpath']}"
     cover_url = f"{raw_base}/{item['poster_relpath']}" if item.get("poster_relpath") else None
+    meta_caption = build_meta_caption(item["caption"])
+    meta_title = clean_meta_title(item["title"])
     results = {}
 
-    # 1. Facebook Page
+    # 1. Facebook Page Reel
     try:
         fb = exec_tool(
             api_key,
-            "FACEBOOK_CREATE_VIDEO_POST",
+            "FACEBOOK_PUBLISH_PAGE_REEL",
             FB_ACCOUNT,
             {
                 "page_id": FB_PAGE_ID,
                 "file_url": video_url,
-                "title": item["title"],
-                "description": item["caption"],
-                "published": True,
+                "title": meta_title,
+                "description": meta_caption,
+                "video_state": "PUBLISHED",
             },
-            "Publish scheduled SafeDeen video to Facebook Page.",
+            "Publish scheduled SafeDeen Reel to Facebook Page.",
         )
         if fb.get("successful") is False:
             results["facebook_error"] = fb
@@ -194,7 +215,7 @@ def publish_item(api_key: str, item: dict, raw_base: str, today: str) -> bool:
             "ig_user_id": IG_USER_ID,
             "media_type": "REELS",
             "video_url": video_url,
-            "caption": item["caption"],
+            "caption": meta_caption,
             "share_to_feed": True,
         }
         if cover_url:
