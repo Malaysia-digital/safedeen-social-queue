@@ -1718,7 +1718,85 @@
     "caption": "Your child keeps saying 'Let Him Cook' — here is what it actually means.\n\nMeaning: Cheering on someone doing something reckless or chaotic.\nWhy it harms: Encourages cheering on bad behavior for views.\n\nSurah Al-Ma'idah 5:2: Cooperate in righteousness, not sin.\n\nMove to SafeDeen.com — Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
     "video_relpath": "2026-12-30-cmp037-19-vdo2/reel_opt.mp4",
     "poster_relpath": "2026-12-30-cmp037-19-vdo2/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-30",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "id": "1240462481639934"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 25.6s (6 status checks)",
+          "id": "18126555850980887"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_QuQG2phs4BLA",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: 50ca3314-18cb-4bd7-99bf-cccd21411734]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-30T07:30:59",
+          "creative_type": "REGULAR",
+          "description": "Your child keeps saying 'Let Him Cook' â here is what it actually means.\n\nMeaning: Cheering on someone doing something reckless or chaotic.\nWhy it harms: Encourages cheering on bad behavior for views.\n\nSurah Al-Ma'idah 5:2: Cooperate in righteousness, not sin.\n\nMove to SafeDeen.com â Islamic YouTube for Muslim Kids!\n\n#SafeDeen #StopBrainRot #MuslimParenting #IslamicParenting #MuslimKids #HalalScreenTime",
+          "dominant_color": null,
+          "id": "1136173812282235399",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/30/67/a1/3067a1d941f625eac0455a44ec6306f8.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/30/67/a1/3067a1d941f625eac0455a44ec6306f8.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/30/67/a1/3067a1d941f625eac0455a44ec6306f8.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/30/67/a1/3067a1d941f625eac0455a44ec6306f8.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "Your child keeps saying 'Let Him Cook' â here is what it actually means. #Shorts"
+        }
+      }
+    }
   },
   {
     "id": "cmp037-20",
