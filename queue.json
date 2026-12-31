@@ -1806,7 +1806,88 @@
     "caption": "Why did the Prophet eat cucumbers with fresh dates?\n\nCucumber (Al-Qiththa) — Faith & Science for Muslim Kids!\n\nScience Facts:\n• ~95% Water — natural hydration & cooling on hot days\n• Silica & Vitamin K — supports growing bones & skin\n• Paired with Dates — balances natural sugar & cooling minerals\n\nSave this & share it with another Muslim parent!\n\n#SafeDeen #MuslimKids #MuslimParenting #IslamicParenting #FaithAndScience",
     "video_relpath": "cmp005/ep03-cucumber/ep03-cucumber_kids.mp4",
     "poster_relpath": "cmp005/ep03-cucumber/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2026-12-31",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "finish_success": true,
+          "upload_success": true,
+          "video_id": "1721714106257575",
+          "video_state": "PUBLISHED"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 25.7s (6 status checks)",
+          "id": "18122796362466588"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_4oDGeeuLChBS",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: a5e54d54-1b31-4626-801b-0f9f4ca199c8]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2026-12-31T07:35:18",
+          "creative_type": "REGULAR",
+          "description": "Why did the Prophet eat cucumbers with fresh dates?\n\nCucumber (Al-Qiththa) â Faith & Science for Muslim Kids!\n\nScience Facts:\nâ¢ ~95% Water â natural hydration & cooling on hot days\nâ¢ Silica & Vitamin K â supports growing bones & skin\nâ¢ Paired with Dates â balances natural sugar & cooling minerals\n\nSave this & share it with another Muslim parent!\n\n#SafeDeen #MuslimKids #MuslimParenting #IslamicParenting #FaithAndScience",
+          "dominant_color": null,
+          "id": "1136173812282318291",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/79/aa/6a/79aa6a5f51659adbb69832c79f985279.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/79/aa/6a/79aa6a5f51659adbb69832c79f985279.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/79/aa/6a/79aa6a5f51659adbb69832c79f985279.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/79/aa/6a/79aa6a5f51659adbb69832c79f985279.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "Cucumber (Al-Qiththa) â Why did the Prophet eat cucumbers with fresh dates? #Shorts"
+        }
+      }
+    }
   },
   {
     "id": "cmp005-frt-10-ep04-pumpkin",
