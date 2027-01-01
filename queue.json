@@ -1897,7 +1897,88 @@
     "caption": "Which vegetable did the Prophet pick right out of his bowl?\n\nPumpkin / Gourd (Ad-Dubba) — Faith & Science for Muslim Kids!\n\nScience Facts:\n• Beta-Carotene (Vitamin A) — protects eyesight & immunity\n• Broad Cooling Leaves — sheltered Prophet Yunus AS in the desert\n• Soluble Fiber & Potassium — gentle digestion & heart support\n\nSave this & share it with another Muslim parent!\n\n#SafeDeen #MuslimKids #MuslimParenting #IslamicParenting #FaithAndScience",
     "video_relpath": "cmp005/ep04-pumpkin/ep04-pumpkin_kids.mp4",
     "poster_relpath": "cmp005/ep04-pumpkin/poster.jpg",
-    "status": "pending"
+    "status": "published",
+    "published_date": "2027-01-01",
+    "results": {
+      "facebook": {
+        "successful": true,
+        "data": {
+          "finish_success": true,
+          "upload_success": true,
+          "video_id": "2084413545582831",
+          "video_state": "PUBLISHED"
+        }
+      },
+      "instagram": {
+        "successful": true,
+        "data": {
+          "composio_execution_message": "Container reached FINISHED status after 25.9s (6 status checks)",
+          "id": "18141578872783579"
+        }
+      },
+      "youtube_error": {
+        "res": {
+          "data": {
+            "message": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+            "status_code": 429
+          },
+          "error": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683...",
+          "log_id": "log_2K9UtEBYsqtw",
+          "result_type": "failed"
+        },
+        "err": "YouTube API did not provide upload URL. Status: 429. Response: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:10683... [x-request-id: 9415721c-cd29-4b1c-9081-7f91eaa6e4e1]"
+      },
+      "pinterest": {
+        "successful": true,
+        "data": {
+          "ai_disclosures": null,
+          "alt_text": null,
+          "board_id": "1136173880934334226",
+          "board_owner": {
+            "username": "adminsafedeen"
+          },
+          "board_section_id": null,
+          "created_at": "2027-01-01T07:47:47",
+          "creative_type": "REGULAR",
+          "description": "Which vegetable did the Prophet pick right out of his bowl?\n\nPumpkin / Gourd (Ad-Dubba) â Faith & Science for Muslim Kids!\n\nScience Facts:\nâ¢ Beta-Carotene (Vitamin A) â protects eyesight & immunity\nâ¢ Broad Cooling Leaves â sheltered Prophet Yunus AS in the desert\nâ¢ Soluble Fiber & Potassium â gentle digestion & heart support\n\nSave this & share it with another Muslim parent!\n\n#SafeDeen #MuslimKids #MuslimParenting #IslamicParenting #FaithAndScience",
+          "dominant_color": null,
+          "id": "1136173812282394368",
+          "is_owner": true,
+          "link": "https://safedeen.com/",
+          "media": {
+            "cover_image_url": null,
+            "duration": null,
+            "height": null,
+            "images": {
+              "1200x": {
+                "height": 1920,
+                "url": "https://i.pinimg.com/1200x/bc/e9/06/bce9068aa93da8669bd03d78702b0b9f.jpg",
+                "width": 1080
+              },
+              "150x150": {
+                "height": 150,
+                "url": "https://i.pinimg.com/150x150/bc/e9/06/bce9068aa93da8669bd03d78702b0b9f.jpg",
+                "width": 150
+              },
+              "400x300": {
+                "height": 300,
+                "url": "https://i.pinimg.com/400x300/bc/e9/06/bce9068aa93da8669bd03d78702b0b9f.jpg",
+                "width": 400
+              },
+              "600x": {
+                "height": 1002,
+                "url": "https://i.pinimg.com/564x/bc/e9/06/bce9068aa93da8669bd03d78702b0b9f.jpg",
+                "width": 564
+              }
+            },
+            "items": null,
+            "media_type": "image",
+            "width": null
+          },
+          "title": "Pumpkin / Gourd (Ad-Dubba) â Which vegetable did the Prophet pick right out of his bowl? #Shorts"
+        }
+      }
+    }
   },
   {
     "id": "cmp005-frt-11-ep05-truffle",
